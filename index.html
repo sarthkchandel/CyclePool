@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CyclePool IITR</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <div class="brand">
+        <div class="logo">🚲</div>
+        <div>
+          <h1>CyclePool — IIT Roorkee</h1>
+          <div class="subtitle">Borrow & lend campus cycles — simple, peer-to-peer</div>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="https://docs.google.com/forms/d/e/YOUR_LIST_FORM_ID/viewform" target="_blank">List a cycle</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero card">
+        <h2>Find a cycle nearby — fast</h2>
+        <p class="muted">Browse available cycles listed by students. When you find one, click Request to open the booking form.</p>
+      </section>
+
+      <section class="controls card">
+        <div class="control-row">
+          <input id="search" type="search" placeholder="Search by hostel, cycle type..." />
+          <select id="filterHostel">
+            <option value="">All hostels</option>
+            <option value="A-Hostel">A-Hostel</option>
+            <option value="B-Hostel">B-Hostel</option>
+            <option value="C-Hostel">C-Hostel</option>
+          </select>
+          <button id="refresh" class="btn small">Refresh</button>
+        </div>
+      </section>
+
+      <section id="listings" class="grid">
+        <!-- cards get inserted here by JS -->
+      </section>
+
+      <section class="card info">
+        <h3>How it works (simple)</h3>
+        <ol>
+          <li>Owner lists their cycle (one time) using the "List a cycle" form.</li>
+          <li>CyclePool shows available cycles here.</li>
+          <li>Click Request to open the booking form (pre-filled with listing id).</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <small>Built for Community Outreach — IIT Roorkee</small>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
